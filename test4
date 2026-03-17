@@ -1,0 +1,9 @@
+Compute the following quantity
+
+Temp_MPS1[1] = ITensor ord=2
+Dim 1: (dim=2|id=47|"S=1/2,Site,n=1")
+Dim 2: (dim=4|id=981|"Link,l=1")
+NDTensors.Dense{Float64, Vector{Float64}}
+ 2×4
+  3.9294282340512696  1.2318253105435246  -0.1564246871844296   -0.14427753437231464
+ -1.28590935413535    3.762424442126282    0.14875710268472056  -0.15122602070432828

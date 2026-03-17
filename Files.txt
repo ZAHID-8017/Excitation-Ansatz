@@ -1,0 +1,10 @@
+scalar(dag(B_approx) * B_approx) = 0.0
+scalar(dag(B_approx) * B_approx) = 0.0
+scalar(dag(B_approx) * B_approx) = 0.0
+scalar(dag(B_approx) * B_approx) = 2.204255179018978e-6
+scalar(dag(B_approx) * B_approx) = 6.280742528467993e-5
+scalar(dag(B_approx) * B_approx) = 0.008176702965675211
+scalar(dag(B_approx) * B_approx) = 1.1138926625259669
+scalar(dag(B_approx) * B_approx) = 13.682482043089424
+scalar(dag(B_approx) * B_approx) = 63.958662846439594
+scalar(dag(B_approx) * B_approx) = 83.95810399130006
